@@ -1,6 +1,7 @@
-package com.zonnon.rawg.games.core.network
+package com.zonnon.rawg.games.di
 
 import com.jakewharton.retrofit2.converter.kotlinx.serialization.asConverterFactory
+import com.zonnon.rawg.games.core.network.RawgApiService
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -12,7 +13,7 @@ import javax.inject.Singleton
 
 @Module
 @InstallIn(SingletonComponent::class)
-class NetworkModule {
+object NetworkModule {
     @Provides
     @Singleton
     fun provideRawgApiService(): RawgApiService {

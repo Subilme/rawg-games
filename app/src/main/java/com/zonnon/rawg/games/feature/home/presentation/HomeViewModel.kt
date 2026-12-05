@@ -2,7 +2,7 @@ package com.zonnon.rawg.games.feature.home.presentation
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.zonnon.rawg.games.feature.home.data.GameRepository
+import com.zonnon.rawg.games.feature.home.domain.repository.GameRepository
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
