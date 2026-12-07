@@ -1,7 +1,7 @@
 package com.zonnon.rawg.games.di
 
-import com.zonnon.rawg.games.feature.home.data.repository.GameRepositoryImpl
-import com.zonnon.rawg.games.feature.home.domain.repository.GameRepository
+import com.zonnon.rawg.games.feature.games.data.repositories.GameRepositoryImpl
+import com.zonnon.rawg.games.feature.games.domain.repositories.GameRepository
 import dagger.Binds
 import dagger.Module
 import dagger.hilt.InstallIn

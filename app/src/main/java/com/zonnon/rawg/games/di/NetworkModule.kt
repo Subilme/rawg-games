@@ -1,7 +1,7 @@
 package com.zonnon.rawg.games.di
 
 import com.jakewharton.retrofit2.converter.kotlinx.serialization.asConverterFactory
-import com.zonnon.rawg.games.core.network.RawgApiService
+import com.zonnon.rawg.games.core.network.RawgApi
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -16,7 +16,7 @@ import javax.inject.Singleton
 object NetworkModule {
     @Provides
     @Singleton
-    fun provideRawgApiService(): RawgApiService {
+    fun provideRawgApiService(): RawgApi {
         val json = Json { ignoreUnknownKeys = true }
         val contentType = "application/json".toMediaType()
         val converterFactory = json.asConverterFactory(contentType)
@@ -26,6 +26,6 @@ object NetworkModule {
             .addConverterFactory(converterFactory)
             .build()
 
-        return retrofit.create(RawgApiService::class.java)
+        return retrofit.create(RawgApi::class.java)
     }
 }
